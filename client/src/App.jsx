@@ -45,7 +45,12 @@ export default function App() {
           form.append("audio", blob, "recording.webm");
 
           // Send to backend
-          const res = await fetch("http://localhost:4000/api/project-info", {
+          // const res = await fetch("http://localhost:4000/api/project-info", {
+          //   method: "POST",
+          //   body: form,
+          // });
+
+          const res = await fetch("https://whisperapp-oo3a.onrender.com", {
             method: "POST",
             body: form,
           });
